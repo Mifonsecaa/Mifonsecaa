@@ -1,6 +1,6 @@
 ## Miguel Angel Fonseca
 
-Estudiante de último semestre de Ciencias de la Computación en la Universidad Nacional de Colombia (Medellín).
+Científico de la Computación en la Universidad Nacional de Colombia (Medellín).
 Enfocado en Data Science, Machine Learning e Inteligencia Artificial.
 
 **Stack principal**
